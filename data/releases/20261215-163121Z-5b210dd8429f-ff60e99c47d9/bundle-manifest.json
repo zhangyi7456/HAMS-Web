@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "buildId": "20261215-163121Z-5b210dd8429f-ff60e99c47d9",
+  "productVersion": "6.1.0",
+  "strategyVersion": "1.2.0",
+  "sourceCommit": "5b210dd8429fe6ba5831d2cd698ce6af24610ef0",
+  "generatedAt": "2026-12-15T16:31:21+00:00",
+  "files": [
+    {
+      "path": "snapshot.json",
+      "sha256": "a91eac8c49615babc0ce7e4eb202303ec8aa9248a202e295239f0df309ceb10e",
+      "bytes": 286863
+    },
+    {
+      "path": "health.json",
+      "sha256": "394279f76f2a4cfeb25b43f07ecfbefb4b938f404395a5d26898f5a60fc563f2",
+      "bytes": 2408
+    },
+    {
+      "path": "decision-log.json",
+      "sha256": "10f06985a2a1637e6c6137789392d495dd7245ca7613b1276755b1ed475774c7",
+      "bytes": 125141
+    },
+    {
+      "path": "market-series.json",
+      "sha256": "8e87655615fbbe1520098349ff7410cfa5905eeb811571d181d497440d21e399",
+      "bytes": 1265292
+    },
+    {
+      "path": "adjusted-prices.csv",
+      "sha256": "d16a4b8934be49c34af802f5e91678dec933e4f18c29e99375d644d6b2a3cbb5",
+      "bytes": 112282
+    },
+    {
+      "path": "parameter-sensitivity.csv",
+      "sha256": "54fa46371e08e86c04e15ce5a038908f78db82db606f47e9b14b243f5fceff2f",
+      "bytes": 18813
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "e7233c099720084225ffff8ef78c8300505eb9fb7413773c5f71839e2ae3850e",
+      "bytes": 964
+    },
+    {
+      "path": "risk-control-models.md",
+      "sha256": "9ae8e1261b3787a56a7fb81b53b189e1295f537638de2d0c88ee3ff5be201bf7",
+      "bytes": 9663
+    }
+  ],
+  "containsPrivatePortfolioData": false
+}
