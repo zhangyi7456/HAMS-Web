@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1",
-  "buildId": "20261029-151527Z-6175352bd528-ff60e99c47d9",
+  "buildId": "20261216-050048Z-5b210dd8429f-ff60e99c47d9",
   "entries": [
     {
       "date": "2021-11-30",
@@ -3324,6 +3324,152 @@
       "reason": "月末风险评分确定权益总量，趋势/强弱/波动惩罚确定内部份额",
       "previousHash": "8ed5bbf3dc046d554f09d7b8c7a84794d43e36e83bc3b3693d7b62a12d00d55c",
       "recordHash": "0f073d39542cd271c1571b2f148c6511a6cde5b7a5b0bb653d1363bfabbdfa0b"
+    },
+    {
+      "decisionId": "FRAIS-1.2.0-2026-10-30",
+      "decisionType": "RECONSTRUCTED",
+      "date": "2026-10-30",
+      "signalDate": "2026-10-30",
+      "effectiveDate": "2026-11-02",
+      "recordedAt": "2026-10-30T15:00:00+08:00",
+      "strategyVersion": "1.2.0",
+      "productVersion": "6.1.0",
+      "buildId": "20261215-163121Z-5b210dd8429f-ff60e99c47d9",
+      "sourceCommit": "5b210dd8429fe6ba5831d2cd698ce6af24610ef0",
+      "configVersion": 3,
+      "configFingerprint": "ff60e99c47d94ae3",
+      "inputFingerprint": "5f303b2903107926319c917b52d939e5387b93fa7bb5852b9659fca69d5e2fdb",
+      "providerFingerprint": "b99187783fb08f3289e7ff5082694cde9c569c22516171fe2223d783b5eb0520",
+      "inputRange": {
+        "firstDate": "2020-11-16",
+        "lastDate": "2026-10-30",
+        "observations": 1444
+      },
+      "effectiveRule": "收盘后确认，最早下一交易日人工使用",
+      "riskScore": 0.7778471667950062,
+      "riskRegime": "GREEN",
+      "trendBreadth": 0.65,
+      "equityTarget": 0.7466833200308015,
+      "targetWeights": {
+        "510300": 0.1400031225057753,
+        "512890": 0.20042046485138645,
+        "513500": 0.2195889026659401,
+        "513100": 0.13066958100539025,
+        "588000": 0.05600124900231011,
+        "518880": 0.0506633359938397,
+        "511010": 0.20265334397535878
+      },
+      "trendScores": {
+        "510300": -1.0,
+        "512890": 1.0,
+        "513500": 1.0,
+        "513100": 1.0,
+        "588000": -1.0,
+        "518880": -1.0,
+        "511010": 1.0
+      },
+      "relativeStrength": {
+        "510300": -1.0,
+        "512890": 0.4539159571846547,
+        "513500": 0.8585824616193123,
+        "513100": 1.0,
+        "588000": -0.3350843893087526
+      },
+      "volScore": 1.0,
+      "ddScore": 0.6767358339750309,
+      "drawdown": -0.06465283320499382,
+      "healthAudit": {
+        "status": "PASS",
+        "blocking": false
+      },
+      "timingAudit": {
+        "status": "PASS",
+        "signalAtClose": true,
+        "positionShiftTradingDays": 1,
+        "monthEndOnly": true
+      },
+      "modelAudit": {
+        "status": "PASS",
+        "strategyFrozen": true
+      },
+      "premium": null,
+      "tradeSuggestion": "需结合本机持仓、输入时效与溢价门控另行计算",
+      "reason": "月末风险评分确定权益总量，趋势/强弱/波动惩罚确定内部份额",
+      "previousHash": "0f073d39542cd271c1571b2f148c6511a6cde5b7a5b0bb653d1363bfabbdfa0b",
+      "recordHash": "686d83f24765838d3b3d27aa16604596f33d08bbbcd7c60bd838689eef6c977b"
+    },
+    {
+      "decisionId": "FRAIS-1.2.0-2026-11-30",
+      "decisionType": "LIVE_CONFIRMED",
+      "date": "2026-11-30",
+      "signalDate": "2026-11-30",
+      "effectiveDate": "2026-12-01",
+      "recordedAt": "2026-12-15T16:31:21+00:00",
+      "strategyVersion": "1.2.0",
+      "productVersion": "6.1.0",
+      "buildId": "20261215-163121Z-5b210dd8429f-ff60e99c47d9",
+      "sourceCommit": "5b210dd8429fe6ba5831d2cd698ce6af24610ef0",
+      "configVersion": 3,
+      "configFingerprint": "ff60e99c47d94ae3",
+      "inputFingerprint": "197a482a8d22a0fe6903d9f8ff81d74ee85677bc366832667e80b625b56441af",
+      "providerFingerprint": "b99187783fb08f3289e7ff5082694cde9c569c22516171fe2223d783b5eb0520",
+      "inputRange": {
+        "firstDate": "2020-11-16",
+        "lastDate": "2026-11-30",
+        "observations": 1465
+      },
+      "effectiveRule": "收盘后确认，最早下一交易日人工使用",
+      "riskScore": 0.6727535381976872,
+      "riskRegime": "YELLOW",
+      "trendBreadth": 0.5750000000000001,
+      "equityTarget": 0.7214608491674449,
+      "targetWeights": {
+        "510300": 0.13527390921889593,
+        "512890": 0.2164382547502335,
+        "513500": 0.18938347290645294,
+        "513100": 0.11078229873274449,
+        "588000": 0.06958291355911772,
+        "518880": 0.05570783016651102,
+        "511010": 0.22283132066604408
+      },
+      "trendScores": {
+        "510300": -1.0,
+        "512890": 1.0,
+        "513500": 0.6,
+        "513100": 0.0,
+        "588000": 0.0,
+        "518880": -1.0,
+        "511010": 1.0
+      },
+      "relativeStrength": {
+        "510300": -1.0,
+        "512890": 1.0,
+        "513500": 0.2194396424947096,
+        "513100": 0.03669059095388838,
+        "588000": -0.3214560560452556
+      },
+      "volScore": 0.7787645966236685,
+      "ddScore": 0.7071796468970156,
+      "drawdown": -0.058564070620596875,
+      "healthAudit": {
+        "status": "PASS",
+        "blocking": false
+      },
+      "timingAudit": {
+        "status": "PASS",
+        "signalAtClose": true,
+        "positionShiftTradingDays": 1,
+        "monthEndOnly": true
+      },
+      "modelAudit": {
+        "status": "PASS",
+        "strategyFrozen": true
+      },
+      "premium": null,
+      "tradeSuggestion": "需结合本机持仓、输入时效与溢价门控另行计算",
+      "reason": "月末风险评分确定权益总量，趋势/强弱/波动惩罚确定内部份额",
+      "previousHash": "686d83f24765838d3b3d27aa16604596f33d08bbbcd7c60bd838689eef6c977b",
+      "recordHash": "d10f80d08a6dea7b946e2c5de7a893a93ca803c3d46769c5b7cb13720c96ffbb"
     }
   ]
 }
