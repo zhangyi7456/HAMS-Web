@@ -1,10 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T20:16:05+00:00",
-  "status": "OK",
-  "blocking": false,
-  "summary": "发现 3 项非阻断提示",
+  "generatedAt": "2026-12-17T11:27:58+00:00",
+  "status": "DATA ERROR",
+  "blocking": true,
+  "summary": "V6.2 审查版：历史行情、复权、交易日历及停复牌证据尚未完成正式核验，暂停新的投资建议；行情自动更新已暂停，原数据批次不变。",
   "issues": [
+    {
+      "type": "V62_EVIDENCE_REVIEW",
+      "label": "V6.2 数据证据审查中",
+      "severity": "ERROR",
+      "code": "PORTFOLIO",
+      "details": "当前页面为只读审查版，历史目标仅供回顾；正式回测尚未通过，不构成新的投资建议。"
+    },
     {
       "type": "ADJUSTMENT_FACTOR_REVIEW",
       "label": "复权因子待复核",
